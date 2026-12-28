@@ -3,6 +3,61 @@
   "name": "Switzerland - Super League",
   "matches": [
     {
+      "date": "2026-12-20",
+      "home": "Vaduz",
+      "away": "Lugano",
+      "fthg": 2,
+      "ftag": 2,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Servette",
+      "away": "Young Boys",
+      "fthg": 1,
+      "ftag": 2,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Thun",
+      "away": "Sion",
+      "fthg": 0,
+      "ftag": 1,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Grasshoppers",
+      "away": "Luzern",
+      "fthg": 3,
+      "ftag": 2,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Lausanne",
+      "away": "St. Gallen",
+      "fthg": 2,
+      "ftag": 2,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
       "date": "2026-12-13",
       "home": "Luzern",
       "away": "Servette",

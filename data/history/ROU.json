@@ -3,6 +3,94 @@
   "name": "Romania - Liga 1",
   "matches": [
     {
+      "date": "2026-12-21",
+      "home": "Univ. Craiova",
+      "away": "Otelul",
+      "fthg": 6,
+      "ftag": 0,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-20",
+      "home": "UTA Arad",
+      "away": "U. Cluj",
+      "fthg": 2,
+      "ftag": 3,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Dinamo Bucuresti",
+      "away": "FC Rapid Bucuresti",
+      "fthg": 1,
+      "ftag": 2,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Sepsi Sf. Gheorghe",
+      "away": "Csikszereda M. Ciuc",
+      "fthg": 4,
+      "ftag": 1,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Petrolul",
+      "away": "FC Voluntari",
+      "fthg": 4,
+      "ftag": 1,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-19",
+      "home": "FC Botosani",
+      "away": "FCSB",
+      "fthg": 0,
+      "ftag": 0,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Farul Constanta",
+      "away": "FC Arges",
+      "fthg": 3,
+      "ftag": 1,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
+      "date": "2026-12-18",
+      "home": "CFR Cluj",
+      "away": "Corvinul",
+      "fthg": 1,
+      "ftag": 1,
+      "hc": 0,
+      "ac": 0,
+      "hy": 0,
+      "ay": 0
+    },
+    {
       "date": "2026-12-14",
       "home": "Otelul",
       "away": "Petrolul",
